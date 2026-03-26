@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal | Vinalink Media x HSB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { navy: '#1F3D7A', red: '#E30613', gray: '#F5F7FA' }
+                    },
+                    boxShadow: {
+                        'bento': '0 4px 24px -4px rgba(0, 0, 0, 0.05), 0 12px 32px -8px rgba(31, 61, 122, 0.08)',
+                        'glass': '0 8px 32px 0 rgba(31, 61, 122, 0.05)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F5F7FA; color: #111827; }
+        .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,0.3); }
+        .text-gradient { background: linear-gradient(135deg, #E30613 0%, #FF4B55 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .reveal-delay-1 { transition-delay: 150ms; }
+        .reveal-delay-2 { transition-delay: 300ms; }
+        .logo-grayscale { filter: grayscale(100%) opacity(0.5); transition: all 0.4s ease; }
+        .logo-grayscale:hover { filter: grayscale(0%) opacity(1); }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-nav h-20 flex items-center justify-between px-6 bg-white/80 backdrop-blur-md border-b border-gray-100 shadow-sm transition-all duration-300">
+    <div class="flex items-center gap-8">
+        <img src="https://vinalink.com/uploaded/logo/logo.png" alt="Vinalink Media" class="h-10 object-contain">
+        <div class="h-6 w-px bg-gray-300 hidden md:block"></div>
+        <span class="text-sm font-bold text-brand-navy hidden md:block tracking-wider uppercase">Strategic Proposal</span>
+    </div>
+    <div class="flex items-center gap-4">
+        <span class="text-sm font-medium text-gray-500">Client:</span>
+        <img src="https://cdnportal.vnu.edu.vn/data/0/images/2025/05/08/upload_2/logo-hsb.jpg?w=1920&dpi=72" alt="HSB" class="h-12 object-contain ">
+    </div>
+</nav>
+
+<section class="pt-40 pb-20 bg-brand-gray relative overflow-hidden font-sans">
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0 opacity-20 pointer-events-none">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-red rounded-full blur-3xl"></div>
+        <div class="absolute top-1/2 -left-24 w-72 h-72 bg-brand-navy rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+        <div class="inline-block px-4 py-2 bg-white rounded-full text-brand-red font-bold text-sm mb-6 shadow-sm reveal border border-red-100 uppercase tracking-widest">
+            Chiến lược Answer Engine Optimization (AEO)
+        </div>
+        <h1 class="text-5xl md:text-7xl font-black text-brand-navy tracking-tight mb-8 reveal reveal-delay-1 leading-tight">
+            Tái cấu trúc Nguồn chuẩn <br/>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-navy to-brand-red">Tăng khả năng AI Search</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-12 reveal reveal-delay-2 leading-relaxed">
+            Giải pháp chuyên biệt dành cho Trường Quản trị và Kinh doanh (HSB) nhằm tối ưu kiến trúc thông tin, kết nối luồng tri thức với luồng chuyển đổi tuyển sinh trong kỷ nguyên AI.
+        </p>
+        <div class="reveal reveal-delay-2">
+            <a href="#giai-phap" class="px-8 py-4 bg-brand-red text-white rounded-full font-bold hover:bg-red-700 transition-all shadow-lg inline-block">
+                Khám phá Lộ trình 90 Ngày
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-white font-sans" id="boi-canh">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12 reveal">
+            <div class="w-12 h-1 bg-brand-red"></div>
+            <h2 class="text-3xl md:text-4xl font-black text-brand-navy tracking-tight">Bối cảnh & Mục tiêu</h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-1 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-brand-gray rounded-bl-full -z-10"></div>
+                <div class="w-12 h-12 bg-brand-gray rounded-2xl flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6 text-brand-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-black text-brand-navy mb-4">Tình hình hiện tại</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">HSB sở hữu nền tảng nội dung và tài sản thương hiệu mạnh (Cử nhân, Thạc sĩ, Tiến sĩ, Job portal...). Định vị tổ chức rõ ràng trong hệ VNU.</p>
+                <div class="p-4 bg-red-50 rounded-xl border border-red-100">
+                    <p class="text-brand-red font-medium text-sm">
+                        <span class="font-bold">Điểm nghẽn:</span> Hệ thông tin phân tán. Lạm dụng link ngoài (Drive, bit.ly, subdomains) phục vụ vận hành ngắn hạn nhưng phá vỡ cấu trúc nguồn chuẩn cho AI.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-2 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-brand-navy/5 rounded-bl-full -z-10"></div>
+                <div class="w-12 h-12 bg-brand-navy/10 rounded-2xl flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6 text-brand-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-black text-brand-navy mb-4">Mục tiêu AEO</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">Tăng khả năng AI Search hiểu đúng, trích xuất chuẩn và điều hướng người dùng về trang chính thức của HSB cho các truy vấn ý định cao.</p>
+                <ul class="space-y-3 mt-6">
+                    <li class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-brand-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        <span class="text-gray-700">Tối ưu trực tiếp cho mục tiêu tuyển sinh và tư vấn.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <svg class="w-5 h-5 text-brand-red mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                        <span class="text-gray-700">Tạo khách hàng tiềm năng chất lượng, không chỉ tăng traffic ảo.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-brand-gray font-sans" id="chan-doan">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12 reveal">
+            <div class="w-12 h-1 bg-brand-red"></div>
+            <h2 class="text-3xl md:text-4xl font-black text-brand-navy tracking-tight">Chẩn đoán Nỗi đau & Giả thuyết</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-1">
+                <span class="text-4xl mb-4 block">🎯</span>
+                <h4 class="text-xl font-bold text-brand-navy mb-3">Thiếu Nguồn Chuẩn Rõ Ràng</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Người dùng và AI bối rối khi xác định trang gốc trả lời các câu hỏi cốt lõi (HSB là gì, học phí, điều kiện). Nội dung trùng lặp ở nhiều lớp làm AI chọn nhầm nguồn.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-2">
+                <span class="text-4xl mb-4 block">🧭</span>
+                <h4 class="text-xl font-bold text-brand-navy mb-3">Điều Hướng Thay Vì Trả Lời</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Nhiều trang mang tính chất thông báo thay vì trả lời trực diện. Thiếu logic "trả lời nhanh đầu bài" và schema cốt lõi của hệ SEO thích nghi AI.</p>
+            </div>
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-3">
+                <span class="text-4xl mb-4 block">🔗</span>
+                <h4 class="text-xl font-bold text-brand-navy mb-3">Đứt Gãy Luồng Chuyển Đổi</h4>
+                <p class="text-gray-600 text-sm leading-relaxed">Luồng tri thức và luồng chuyển đổi tách rời. Thông tin uy tín không được nối chặt với các trang có ý định đăng ký cao, làm giảm ưu tiên trích dẫn từ AI.</p>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal">
+            <h3 class="text-2xl font-black text-brand-navy mb-6 border-b pb-4">4 Giả thuyết Cốt lõi</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+                <div class="flex gap-4">
+                    <div class="w-8 h-8 rounded-full bg-brand-navy text-white flex items-center justify-center font-bold flex-shrink-0">1</div>
+                    <div>
+                        <h5 class="font-bold text-brand-navy mb-1">Kiến trúc thông tin > Sản lượng</h5>
+                        <p class="text-sm text-gray-600">Bài toán không phải viết thêm, mà là phân vai rõ trang nền tảng, trang tuyển sinh năm và tài liệu hỗ trợ.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-8 h-8 rounded-full bg-brand-navy text-white flex items-center justify-center font-bold flex-shrink-0">2</div>
+                    <div>
+                        <h5 class="font-bold text-brand-navy mb-1">Vận hành ngắn hạn cản trở AI</h5>
+                        <p class="text-sm text-gray-600">Hệ thống đang phục vụ tốt thao tác vận hành nhưng làm giảm tính tập trung tri thức trên domain chính.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-8 h-8 rounded-full bg-brand-navy text-white flex items-center justify-center font-bold flex-shrink-0">3</div>
+                    <div>
+                        <h5 class="font-bold text-brand-navy mb-1">Khoảng cách Thương hiệu & Chuyển đổi</h5>
+                        <p class="text-sm text-gray-600">Vị thế thương hiệu tốt nhưng chưa chuyển hóa thành lợi thế trên trang chuyển đổi do thiếu cấu trúc liên kết.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-8 h-8 rounded-full bg-brand-red text-white flex items-center justify-center font-bold flex-shrink-0">4</div>
+                    <div>
+                        <h5 class="font-bold text-brand-red mb-1">Điểm nghẽn Kỹ thuật (Bottleneck)</h5>
+                        <p class="text-sm text-gray-600">Mọi đề xuất nguồn chuẩn, schema, luồng điều hướng đều phụ thuộc năng lực triển khai của đội Kỹ thuật.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-white font-sans" id="giai-phap">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12 reveal">
+            <div class="w-12 h-1 bg-brand-red"></div>
+            <h2 class="text-3xl md:text-4xl font-black text-brand-navy tracking-tight">Giải pháp Đề xuất</h2>
+        </div>
+
+        <div class="bg-brand-navy rounded-3xl p-10 shadow-bento text-white mb-12 reveal relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl"></div>
+            <h3 class="text-2xl md:text-3xl font-black mb-4">Tái tổ chức thay vì Sản xuất ồ ạt</h3>
+            <p class="text-gray-300 max-w-3xl text-lg leading-relaxed mb-8">
+                Xây dựng Trang Trung Tâm cấp thương hiệu để AI hiểu rõ HSB. Mỗi chương trình trọng điểm có một trang chuẩn lâu dài làm nguồn gốc; trang tuyển sinh theo năm chỉ đóng vai trò cập nhật.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white/10 rounded-2xl p-6 backdrop-blur-sm border border-white/10">
+                    <h4 class="text-brand-red font-bold text-xl mb-3 flex items-center gap-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Lớp 1: SEO & AEO (Vinalink)
+                    </h4>
+                    <ul class="text-gray-300 text-sm space-y-2">
+                        <li>• Chẩn đoán & Định nghĩa cụm truy vấn ưu tiên</li>
+                        <li>• Viết lại cấu trúc trả lời, xây khung nội dung</li>
+                        <li>• Đề xuất liên kết nội bộ & tiêu chí nghiệm thu</li>
+                    </ul>
+                </div>
+                <div class="bg-white/10 rounded-2xl p-6 backdrop-blur-sm border border-white/10">
+                    <h4 class="text-brand-red font-bold text-xl mb-3 flex items-center gap-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        Lớp 2: Kỹ thuật (Triển khai)
+                    </h4>
+                    <ul class="text-gray-300 text-sm space-y-2">
+                        <li>• Thay đổi mẫu trang, điều hướng, UI components</li>
+                        <li>• Tích hợp Schema Markup nâng cao</li>
+                        <li>• Chỉnh sửa mức mã nguồn / CMS</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal">
+            <h3 class="text-2xl font-black text-brand-navy mb-6">Trọng tâm Thử nghiệm (Giai đoạn 1)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-brand-gray rounded-2xl text-center border border-gray-100">
+                    <div class="w-16 h-16 mx-auto bg-white rounded-full flex items-center justify-center shadow-sm mb-4 text-2xl">🏛️</div>
+                    <h5 class="font-bold text-brand-navy">Thương hiệu HSB</h5>
+                    <p class="text-sm text-gray-500 mt-2">Trang trung tâm định vị tổ chức</p>
+                </div>
+                <div class="p-6 bg-brand-gray rounded-2xl text-center border border-gray-100">
+                    <div class="w-16 h-16 mx-auto bg-white rounded-full flex items-center justify-center shadow-sm mb-4 text-2xl">🎓</div>
+                    <h5 class="font-bold text-brand-navy">Tuyển sinh Năm hiện tại</h5>
+                    <p class="text-sm text-gray-500 mt-2">Tối ưu luồng chuyển đổi trực tiếp</p>
+                </div>
+                <div class="p-6 bg-brand-gray rounded-2xl text-center border border-gray-100 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-2 h-full bg-brand-red"></div>
+                    <div class="w-16 h-16 mx-auto bg-white rounded-full flex items-center justify-center shadow-sm mb-4 text-2xl">⭐</div>
+                    <h5 class="font-bold text-brand-navy">1 Chương trình Key</h5>
+                    <p class="text-sm text-gray-500 mt-2">Ví dụ: HSB-MBA hoặc MET</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-brand-gray font-sans">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12 reveal">
+            <div class="w-12 h-1 bg-brand-red"></div>
+            <h2 class="text-3xl md:text-4xl font-black text-brand-navy tracking-tight">Lộ trình & Ngân sách</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-1 relative">
+                <div class="absolute -top-4 -left-4 w-12 h-12 bg-brand-navy text-white rounded-full flex items-center justify-center font-black text-xl shadow-lg">M1</div>
+                <h4 class="text-xl font-bold text-brand-navy mb-4 mt-2">Chẩn đoán & Ưu tiên</h4>
+                <ul class="text-sm text-gray-600 space-y-3">
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Chẩn đoán sâu kiến trúc hiện tại</li>
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Chốt 3 cụm truy vấn ưu tiên</li>
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Phân tích gap nội dung & kỹ thuật</li>
+                </ul>
+            </div>
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-2 relative">
+                <div class="absolute -top-4 -left-4 w-12 h-12 bg-brand-navy text-white rounded-full flex items-center justify-center font-black text-xl shadow-lg">M2</div>
+                <h4 class="text-xl font-bold text-brand-navy mb-4 mt-2">Chuẩn hóa & Tài liệu</h4>
+                <ul class="text-sm text-gray-600 space-y-3">
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Chuẩn hóa nội dung nguồn chuẩn</li>
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Xây dựng cấu trúc trang trung tâm</li>
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Bàn giao tài liệu triển khai kỹ thuật</li>
+                </ul>
+            </div>
+            <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-3 relative">
+                <div class="absolute -top-4 -left-4 w-12 h-12 bg-brand-navy text-white rounded-full flex items-center justify-center font-black text-xl shadow-lg">M3</div>
+                <h4 class="text-xl font-bold text-brand-navy mb-4 mt-2">Nghiệm thu & Đo lường</h4>
+                <ul class="text-sm text-gray-600 space-y-3">
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Nghiệm thu triển khai kỹ thuật</li>
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Đo lường tín hiệu AI Search ban đầu</li>
+                    <li class="flex gap-2"><span class="text-brand-red">•</span> Lập kế hoạch mở rộng giai đoạn tiếp</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border-2 border-brand-red shadow-bento reveal flex flex-col md:flex-row items-center justify-between gap-8">
+            <div>
+                <h3 class="text-2xl font-black text-brand-navy mb-2">Ngân sách Giai đoạn 1 (90 Ngày)</h3>
+                <p class="text-gray-600">Chi phí dành riêng cho hạng mục Tư vấn Chiến lược, SEO & AEO.</p>
+                <p class="text-sm text-brand-red mt-2 italic">* Chưa bao gồm chi phí phát triển kỹ thuật (nếu HSB thuê ngoài).</p>
+            </div>
+            <div class="text-center md:text-right shrink-0">
+                <div class="text-4xl md:text-5xl font-black text-brand-navy tracking-tighter">75 - 90<span class="text-2xl text-gray-500 font-bold ml-2">Triệu VNĐ</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-white font-sans">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center gap-4 mb-12 reveal">
+            <div class="w-12 h-1 bg-brand-red"></div>
+            <h2 class="text-3xl md:text-4xl font-black text-brand-navy tracking-tight">Quản trị Rủi ro & Phối hợp</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-brand-gray rounded-3xl p-8 border border-gray-200 shadow-bento reveal">
+                <h4 class="font-bold text-brand-navy mb-2 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    Kỳ vọng sai lệch
+                </h4>
+                <p class="text-sm text-gray-600">Đây không phải dự án "viết thêm bài". Bản chất là tái cấu trúc nguồn chuẩn để AI truy xuất dễ dàng.</p>
+            </div>
+            <div class="bg-brand-gray rounded-3xl p-8 border border-gray-200 shadow-bento reveal reveal-delay-1">
+                <h4 class="font-bold text-brand-navy mb-2 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    Tách rời Kỹ thuật
+                </h4>
+                <p class="text-sm text-gray-600">Báo giá không bao gồm code web. Cần làm rõ vai trò của đội IT HSB để tránh lệch kỳ vọng trọn gói.</p>
+            </div>
+            <div class="bg-brand-gray rounded-3xl p-8 border border-gray-200 shadow-bento reveal">
+                <h4 class="font-bold text-brand-navy mb-2 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    Đo lường quá sớm
+                </h4>
+                <p class="text-sm text-gray-600">Tín hiệu AEO ban đầu là độ rõ nguồn chuẩn và trích dẫn, không phải số lượng hồ sơ tăng đột biến ngay lập tức.</p>
+            </div>
+            <div class="bg-brand-navy rounded-3xl p-8 border border-brand-navy shadow-bento text-white reveal reveal-delay-1">
+                <h4 class="font-bold mb-2 flex items-center gap-2">
+                    <svg class="w-5 h-5 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    Yêu cầu Bắt buộc
+                </h4>
+                <p class="text-sm text-gray-300">Cần 1 đầu mối đủ thẩm quyền từ HSB để điều phối 3 nhóm: Tuyển sinh, Nội dung/Truyền thông và Kỹ thuật Website.</p>
+            </div>
+        </div>
+        
+        <div class="text-center mt-16 reveal">
+            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">Sự kết hợp giữa tài sản nội dung dồi dào của HSB và phương pháp luận AEO của Vinalink sẽ tạo ra lợi thế cạnh tranh bền vững trong kỷ nguyên AI Search.</p>
+            <a href="#" class="px-8 py-4 bg-brand-red text-white rounded-full font-bold hover:bg-red-700 transition-all shadow-lg inline-block">
+                Phê duyệt Proposal & Bắt đầu
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer class="bg-brand-navy text-white py-12 font-sans border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-6">
+            <img src="https://vinalink.com/uploaded/logo/logo.png" alt="Vinalink Media" class="h-8 object-contain brightness-0 invert">
+            <span class="text-white/30">x</span>
+            <img src="https://hsb.edu.vn/wp-content/uploads/2022/11/HSB-logo-white-expand-1.png" alt="HSB" class="h-10 object-contain">
+        </div>
+        <p class="text-sm text-gray-400">© 2026 Vinalink Media. Confidential Proposal for HSB.</p>
+    </div>
+</footer>
+
+    <script>
+        // Scroll Reveal Animation
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Wait a bit for dynamic content to be ready
+        setTimeout(() => {
+            document.querySelectorAll('.reveal').forEach((el) => {
+                observer.observe(el);
+            });
+        }, 100);
+
+        // Navbar Glass Effect on Scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.glass-nav');
+            if (nav) {
+                if (window.scrollY > 50) {
+                    nav.classList.add('shadow-sm');
+                    nav.style.background = 'rgba(255, 255, 255, 0.95)';
+                } else {
+                    nav.classList.remove('shadow-sm');
+                    nav.style.background = 'rgba(255, 255, 255, 0.85)';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
